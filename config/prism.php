@@ -41,6 +41,10 @@ return [
             'api_key' => env('GEMINI_API_KEY', ''),
             'url' => env('GEMINI_URL', 'https://generativelanguage.googleapis.com/v1beta/models'),
         ],
+        'cloudru' => [
+            'url' => env('CLOUDRU_URL', 'https://foundation-models.api.cloud.ru/v1'),
+            'api_key' => env('CLOUDRU_API_KEY', ''),
+        ],
         'deepseek' => [
             'api_key' => env('DEEPSEEK_API_KEY', ''),
             'url' => env('DEEPSEEK_URL', 'https://api.deepseek.com/v1'),

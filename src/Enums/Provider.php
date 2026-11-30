@@ -7,6 +7,7 @@ namespace Prism\Prism\Enums;
 enum Provider: string
 {
     case Anthropic = 'anthropic';
+    case CloudRu = 'cloudru';
     case DeepSeek = 'deepseek';
     case Ollama = 'ollama';
     case OpenAI = 'openai';
